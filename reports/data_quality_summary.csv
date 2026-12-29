@@ -1,0 +1,7 @@
+dataset,source_rows,silver_rows,removed_rows,silver_status
+clinics,20,20,0,PASSED
+patients,5000,5000,0,PASSED
+appointments,15000,15000,0,PASSED
+visits,10000,10000,0,PASSED
+billing,5000,5000,0,PASSED
+payments,5000,5000,0,PASSED

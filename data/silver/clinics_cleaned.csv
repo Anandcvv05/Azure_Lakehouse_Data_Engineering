@@ -1,0 +1,21 @@
+clinic_id,clinic_name,city,region,active_flag
+C001,CareBridge Clinic 1,Bengaluru,North,True
+C002,CareBridge Clinic 2,Vijayawada,West,True
+C003,CareBridge Clinic 3,Delhi,South,True
+C004,CareBridge Clinic 4,Pune,Central,True
+C005,CareBridge Clinic 5,Pune,Central,True
+C006,CareBridge Clinic 6,Vijayawada,North,True
+C007,CareBridge Clinic 7,Bengaluru,West,True
+C008,CareBridge Clinic 8,Delhi,Central,True
+C009,CareBridge Clinic 9,Chennai,North,True
+C010,CareBridge Clinic 10,Bengaluru,West,True
+C011,CareBridge Clinic 11,Mumbai,West,True
+C012,CareBridge Clinic 12,Tirupati,South,True
+C013,CareBridge Clinic 13,Delhi,South,True
+C014,CareBridge Clinic 14,Vijayawada,North,True
+C015,CareBridge Clinic 15,Delhi,Central,True
+C016,CareBridge Clinic 16,Vijayawada,South,True
+C017,CareBridge Clinic 17,Mumbai,Central,True
+C018,CareBridge Clinic 18,Chennai,Central,True
+C019,CareBridge Clinic 19,Vijayawada,West,True
+C020,CareBridge Clinic 20,Pune,North,True

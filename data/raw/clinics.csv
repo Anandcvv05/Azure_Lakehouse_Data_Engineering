@@ -1,0 +1,21 @@
+clinic_id,clinic_name,city,region,active_flag
+C001,CareBridge Clinic 1,South Robertside,Ohio,True
+C002,CareBridge Clinic 2,Port Jenniferfurt,South Carolina,True
+C003,CareBridge Clinic 3,South Stephanie,Kansas,True
+C004,CareBridge Clinic 4,Lake Kathleen,Arizona,True
+C005,CareBridge Clinic 5,North Kimberlybury,New Jersey,True
+C006,CareBridge Clinic 6,Tatemouth,South Carolina,True
+C007,CareBridge Clinic 7,Theresatown,Oregon,True
+C008,CareBridge Clinic 8,Kellymouth,Nebraska,True
+C009,CareBridge Clinic 9,Adamsside,California,True
+C010,CareBridge Clinic 10,Port Amymouth,Texas,True
+C011,CareBridge Clinic 11,Murphyshire,Utah,True
+C012,CareBridge Clinic 12,West Elizabethstad,Arizona,True
+C013,CareBridge Clinic 13,West Kyleburgh,Arizona,True
+C014,CareBridge Clinic 14,Justinfort,Colorado,True
+C015,CareBridge Clinic 15,Harrisonchester,Colorado,True
+C016,CareBridge Clinic 16,Smithhaven,California,True
+C017,CareBridge Clinic 17,Elijahshire,New Mexico,True
+C018,CareBridge Clinic 18,East Michael,New Hampshire,True
+C019,CareBridge Clinic 19,South Joseph,California,True
+C020,CareBridge Clinic 20,New Matthew,Iowa,True
