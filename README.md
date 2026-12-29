@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Azure Healthcare Data Lakehouse
 
 ## 1. Project Overview
@@ -332,3 +333,6 @@ The project provides practical experience in data engineering, distributed proce
 **Domain:** Healthcare Data Engineering  
 **Architecture:** Medallion Architecture (Bronze, Silver, Gold)  
 **Team Size:** 4 Members
+=======
+# Azure_Lakehouse_Data_Engineering
+>>>>>>> 7303a870a8c3d25aa6cddfb3a98d2e6eef9693f5
